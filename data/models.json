@@ -54,8 +54,8 @@
           "verified": true,
           "swarm": {
             "seeders": 0,
-            "peers": 2,
-            "checked": "2027-01-01T05:00:00Z"
+            "peers": 3,
+            "checked": "2027-01-01T14:22:41Z"
           }
         },
         {
@@ -75,7 +75,7 @@
           "swarm": {
             "seeders": 18,
             "peers": 3,
-            "checked": "2027-01-01T05:00:00Z"
+            "checked": "2027-01-01T14:22:41Z"
           }
         }
       ],
@@ -117,7 +117,7 @@
           "swarm": {
             "seeders": 12,
             "peers": 2,
-            "checked": "2027-01-01T05:00:00Z"
+            "checked": "2027-01-01T14:22:41Z"
           }
         }
       ],
